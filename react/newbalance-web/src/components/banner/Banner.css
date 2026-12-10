@@ -1,0 +1,36 @@
+.black-banner-container{
+     background-color: black;
+       font-family: "Inter", sans-serif;
+       font-weight: 300;
+       
+
+}
+
+.banner-container{
+    width: 95vw;
+    height: 55px;
+    border: 1px solid black;
+    background-color: black;
+    color: white;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: auto;
+  
+}
+
+
+.banner-left-nav{
+    display: flex;
+      gap: 1rem;
+}
+
+.banner-left-nav > p, .banner-right-nav > p, .banner-middle-nav > p{
+  font-size: 0.8rem;
+}
+
+.banner-right-nav{
+    display: flex;
+      gap: 1rem;
+}

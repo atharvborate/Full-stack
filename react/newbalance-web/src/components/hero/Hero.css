@@ -1,0 +1,31 @@
+.hero-main-container{
+    height: 90vh;
+
+
+    background-image: url("../../assets/herobg.webp");
+    background-size: cover;
+}
+
+.hero-content{
+    /* border: 1px solid black; */
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    height: 80vh;
+   justify-content: end;
+   gap: 2rem;
+}
+
+.hero-heading{
+    font-family: "EB Garamond", serif;
+    font-size: 60px;
+    font-weight: 300;
+}
+
+.hero-cta-btn{
+    background-color: black;
+    color: white;
+    width: 9rem;
+    border: none;
+    padding: 1rem 2rem; 
+}

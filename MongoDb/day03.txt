@@ -1,0 +1,57 @@
+Microsoft Windows [Version 10.0.26200.9974]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\athar>mongosh
+Current Mongosh Log ID: 6b0fc852c48b877458ac320f
+Connecting to:          mongodb://127.0.0.1:27017/?directConnection=true&serverSelectionTimeoutMS=2000&appName=mongosh+2.14.3
+Using MongoDB:          8.0.12
+Using Mongosh:          2.14.3
+
+For mongosh info see: https://www.mongodb.com/docs/mongodb-shell/
+
+------
+   The server generated these startup warnings when booting
+   2026-11-11T20:57:14.569+05:30: Access control is not enabled for the database. Read and write access to data and configuration is unrestricted
+------
+
+test> use zeptoDB
+switched to db zeptoDB
+zeptoDB> use zomatoDB
+switched to db zomatoDB
+zomatoDB> show collections
+products
+users
+zomatoDB> db.products.find()
+[
+  {
+    _id: ObjectId('6b0d284c9208b1171588fe68'),
+    name: 'oppo',
+    price: 23000,
+    type: 'monile',
+    category: 'electronic'
+  },
+  {
+    _id: ObjectId('6b0d29ac9208b1171588fe69'),
+    name: 'vivo',
+    price: 24000,
+    type: 'monile',
+    category: 'electronic'
+  },
+  {
+    _id: ObjectId('6b0d29ac9208b1171588fe6a'),
+    name: 'samsung',
+    price: 22000,
+    type: 'monile',
+    category: 'electronic'
+  },
+  {
+    _id: ObjectId('6b0e742834feb51535c184a2'),
+    name: 'iphone',
+    price: 120000,
+    type: 'monile',
+    category: 'electronic'
+  }
+]
+zomatoDB> db.products.createIndex({"name":1})
+name_1
+zomatoDB>

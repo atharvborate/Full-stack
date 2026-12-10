@@ -1,0 +1,7 @@
+to start - mongosh
+
+
+1.show dbs - to show database in server
+2.use dbname- if database is there it will direct use if not it will create and use
+3.show collections - t0 show collections
+4.

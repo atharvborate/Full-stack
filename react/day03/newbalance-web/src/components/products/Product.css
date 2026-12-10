@@ -1,0 +1,17 @@
+.products-container{
+    font-weight: 200;
+    display: flex;
+    gap: 0.5rem;
+    margin: auto;
+    justify-content: center;
+    flex-wrap: wrap;
+    border: 1px solid black;
+}
+
+.product-card{
+    width: 24vw;
+}
+
+.product-card > img{
+    width: 100%;
+}

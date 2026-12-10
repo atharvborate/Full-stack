@@ -1,0 +1,18 @@
+.category-container{
+    height: auto;
+    width: 100vw;
+    border: 2px solid white;
+
+    display: flex;
+    margin: auto;
+    gap: 0.5rem;
+}
+
+.category-card{
+    width: 33%;
+    text-align: center;
+}
+
+.category-card > img{
+    width: 100%;
+}

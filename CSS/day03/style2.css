@@ -1,0 +1,35 @@
+.box{
+    width: 160px;
+    height: 160px;
+    border: 1px solid black;
+}
+
+.green{
+    background-color: green;
+}
+
+.orange{
+    background-color: orange;
+    position: fixed;
+    right: 0;
+    top:0;
+}
+
+.blue{
+    background-color: blue;
+    position:fixed;
+    bottom:0;
+}
+
+.red{
+    background-color: red;
+    position: fixed;
+    right: 0;
+    bottom:0;
+}
+
+.box1{
+    width: 70px;
+    height: 70px;
+    border:1px solid black;
+}

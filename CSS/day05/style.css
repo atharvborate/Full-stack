@@ -1,0 +1,61 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+h1{
+    margin-left:50px;
+    margin-top: 30px;
+}
+
+.container{ 
+    width:100vw;
+    height:60vh;
+    display:flex;
+    justify-content: center;
+    margin-top: 50px;
+    
+}
+
+.card{
+    width:100vw;
+    height:auto;
+    border: 1px solid black;
+}
+
+.card > img{
+    width:100%;
+}
+
+.one{
+    background-image: url("./assets/shoes1.jpeg");
+    background-size: cover;
+}
+.one:hover{
+    background-image: url("./assets/image_1.jpg");
+}
+
+.two{
+    background-image: url("./assets/shoes2.jpeg");
+    background-size: cover;
+}
+.two:hover{
+    background-image: url("./assets/image_2.jpg");
+}
+
+.three{
+    background-image: url("./assets/shoes3.jpeg");
+    background-size: cover;
+}
+.three:hover{
+    background-image: url("./assets/image_3.jpg");
+}
+
+.four{
+    background-image: url("./assets/shoes4.jpeg");
+    background-size: cover;
+}
+.four:hover{
+    background-image: url("./assets/image_4.jpg")
+}

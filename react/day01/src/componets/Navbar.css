@@ -1,0 +1,16 @@
+.navbar-container{
+   border: 1px solid black;
+    /* height: 90px; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90vw;
+    margin: auto;
+}
+
+
+.nav-menu{
+    display: flex;
+    width: 70%;
+    gap: 2rem;
+}

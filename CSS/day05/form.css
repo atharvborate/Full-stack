@@ -1,0 +1,83 @@
+*{
+    padding:0px;
+    margin:0px;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+.main-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+}
+
+.form-container{
+    border: 1px solid whitesmoke;
+    width: 35vw;
+    height: 80vh;
+    margin: auto;
+    border-radius: 4px;
+
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+}
+
+.form-heading{
+    text-align:center;
+    font-weight:300;
+    margin-top:3rem;
+}
+
+.form-subheading{
+    text-align:center;
+    font-weight:400;
+    margin-top:0.5rem;
+    margin-bottom:2rem;
+}
+
+.main-input{
+    border:none;
+    border-bottom:1px solid black;
+    margin-top:1rem;
+    margin-bottom:1rem;
+    padding-bottom:0.5rem;
+}
+
+.main-form{
+    display:flex;
+    flex-direction:column;
+    width:75%;
+    margin:auto;
+}
+
+.btn-container{
+    margin:auto;
+}
+
+.test1{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cta-primary{
+    background-color: #0078D9;
+    padding:1rem;
+    border:none;
+    border-radius:0.5rem;
+    color:white;
+    font-size:1rem;
+}
+
+.cta-secondary{
+    background-color:white;
+    border:1px solid #0078D9;
+    padding:0.4rem 1rem;
+    border-radius: 4px;
+    color: #0078D9;;
+    font-size: 1rem;
+    margin-top: 2rem;
+    margin-left: 2rem;
+}
+
